@@ -2,12 +2,12 @@
 
 All notable changes to PdfiumRaster are documented in this file.
 
-## 2.0.10 - 2026-11-23
+## 2.0.10 - 2026-11-30
 
 ### Changed
 
-- Updated native PDFium runtime packages for Linux, macOS, and Windows from 159.0.8152 to 160.0.8165.
-- Updated SkiaSharp and its native runtime assets from 4.156.1 to 4.157.0.
+- Updated native PDFium runtime packages for Linux, macOS, and Windows from 159.0.8152 to 160.0.8179.
+- Updated SkiaSharp and its native runtime assets from 4.156.1 to 4.158.0.
 - No public API changes.
 
 ### Fixed
