@@ -16,7 +16,7 @@
     <Title>PdfiumRaster</Title>
     <Description>PDFium-backed .NET Standard 2.1 library for rendering PDF pages to images.</Description>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <PackageReleaseNotes>Updates native PDFium runtimes to 160.0.8165 and SkiaSharp and its native assets to 4.157.0. Synchronizes solution lock files. No public API changes.</PackageReleaseNotes>
+    <PackageReleaseNotes>Updates native PDFium runtimes to 160.0.8179 and SkiaSharp and its native assets to 4.158.0. Synchronizes solution lock files. No public API changes.</PackageReleaseNotes>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
     <PackageTags>pdf;pdfium;raster;image;converter</PackageTags>
