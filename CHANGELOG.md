@@ -2,6 +2,18 @@
 
 All notable changes to PdfiumRaster are documented in this file.
 
+## 2.0.11 - 2026-12-10
+
+### Changed
+
+- Updated native PDFium runtime packages for Linux, macOS, and Windows from 160.0.8179 to 160.0.8193.
+- Updated SkiaSharp and its native runtime assets from 4.158.0 to 4.159.0.
+- Updated the xUnit Visual Studio test runner from 4.0.1 to 4.0.2.
+
+### Security
+
+- This release does not address a publicly known PdfiumRaster-specific vulnerability with a CVE or similar identifier.
+
 ## 2.0.10 - 2026-11-30
 
 ### Changed
