@@ -57,7 +57,7 @@ dotnet add package PdfiumRaster
 
 No manual PDFium copy step is required for supported runtime identifiers.
 
-PdfiumRaster 2.0.10 updates the native PDFium runtimes to 160.0.8179 and SkiaSharp and its native assets to 4.158.0.
+PdfiumRaster 2.0.11 updates the native PDFium runtimes to 160.0.8193 and SkiaSharp and its native assets to 4.159.0.
 See the [changelog](https://github.com/gabisonia/PdfiumRaster/blob/master/CHANGELOG.md) for the release details.
 
 PdfiumRaster 2.0 and later require a runtime that implements .NET Standard 2.1. .NET Framework and other
