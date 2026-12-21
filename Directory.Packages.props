@@ -2,7 +2,7 @@
   <PropertyGroup>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
-    <PdfiumNativeVersion>161.0.8206</PdfiumNativeVersion>
+    <PdfiumNativeVersion>161.0.8218</PdfiumNativeVersion>
     <PdfiumCoreVersion>157.0.8100</PdfiumCoreVersion>
   </PropertyGroup>
 
