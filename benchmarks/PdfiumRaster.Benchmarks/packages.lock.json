@@ -185,28 +185,28 @@
           "SkiaSharp.NativeAssets.Win32": "[4.159.0, )",
           "SkiaSharp.NativeAssets.macOS": "[4.159.0, )",
           "System.Threading.Channels": "[11.0.1, )",
-          "bblanchon.PDFium.Linux": "[161.0.8218, )",
-          "bblanchon.PDFium.Win32": "[161.0.8218, )",
-          "bblanchon.PDFium.macOS": "[161.0.8218, )"
+          "bblanchon.PDFium.Linux": "[162.0.8230, )",
+          "bblanchon.PDFium.Win32": "[162.0.8230, )",
+          "bblanchon.PDFium.macOS": "[162.0.8230, )"
         }
       },
       "bblanchon.PDFium.Linux": {
         "type": "CentralTransitive",
-        "requested": "[161.0.8218, )",
-        "resolved": "161.0.8218",
-        "contentHash": "IcKpFc7xk10514RSjQilRW+94bqL3naGjPUhNGr6jRj3kTewRlBUu9HalA+sJ0UfR50/HY7KrsNRp+IG0fhDhg=="
+        "requested": "[162.0.8230, )",
+        "resolved": "162.0.8230",
+        "contentHash": "juNqGxsG67dhJNvervNiw4o/R2kC18GvHa2laIaxzUSf/UyenzRR/NsxpLbid+0Pdbn4xDCQv76DnXXpf6g20w=="
       },
       "bblanchon.PDFium.macOS": {
         "type": "CentralTransitive",
-        "requested": "[161.0.8218, )",
-        "resolved": "161.0.8218",
-        "contentHash": "z86xSamjd0Jje8P8M44vvGJB0JhMK09fwnnrbe6wL18y/Y+GeKfsVDJ6qbUb/mqoVPCmoZWLLX9l7WUmlKuHMQ=="
+        "requested": "[162.0.8230, )",
+        "resolved": "162.0.8230",
+        "contentHash": "Bcyq0i1SlHckArwvQKIpwWCsacYwyxxvzh3a6lmo5T7H+QO4QHXKMUTstpuCNk7luL4wrVMUez19qq18Z4Wj6Q=="
       },
       "bblanchon.PDFium.Win32": {
         "type": "CentralTransitive",
-        "requested": "[161.0.8218, )",
-        "resolved": "161.0.8218",
-        "contentHash": "S31SKPM+MRvZ0RweXT+lDZOEaLwJ42trWUUaxb4H8cbX+gQ+zfLBclW2xbYL2BDiYbA1r/e57Hn5aR9Dou14xQ=="
+        "requested": "[162.0.8230, )",
+        "resolved": "162.0.8230",
+        "contentHash": "9WmZ0fM6iNUJop5nbPN4fO8dPT2LLq4j/RAq5CppzKOzgBWBDFsRjUyqXp7XXSS7dk8wrXLjeFtuej/g6ig5uA=="
       },
       "SkiaSharp": {
         "type": "CentralTransitive",
