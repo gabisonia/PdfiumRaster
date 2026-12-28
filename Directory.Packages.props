@@ -2,7 +2,7 @@
   <PropertyGroup>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
-    <PdfiumNativeVersion>161.0.8218</PdfiumNativeVersion>
+    <PdfiumNativeVersion>162.0.8230</PdfiumNativeVersion>
     <PdfiumCoreVersion>157.0.8100</PdfiumCoreVersion>
   </PropertyGroup>
 
@@ -12,7 +12,7 @@
     <PackageVersion Include="bblanchon.PDFium.macOS" Version="$(PdfiumNativeVersion)" />
     <PackageVersion Include="bblanchon.PDFium.Win32" Version="$(PdfiumNativeVersion)" />
     <PackageVersion Include="coverlet.collector" Version="10.1.1" />
-    <PackageVersion Include="FsCheck.Xunit" Version="3.6.0" />
+    <PackageVersion Include="FsCheck.Xunit" Version="3.6.1" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageVersion Include="PDFiumCore" Version="$(PdfiumCoreVersion)" />
     <PackageVersion Include="SkiaSharp" Version="4.159.0" />

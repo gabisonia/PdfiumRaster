@@ -10,12 +10,12 @@
       },
       "FsCheck.Xunit": {
         "type": "Direct",
-        "requested": "[3.6.0, )",
-        "resolved": "3.6.0",
-        "contentHash": "+J9ukJ8v79Fc8RyNWhduzHlSCA85pc8EKZqewru9nE6E3ytaDVdkx9FbjFwDsERNLj4VkQ0zfMTLAAo915FhtQ==",
+        "requested": "[3.6.1, )",
+        "resolved": "3.6.1",
+        "contentHash": "LuuxFui0B4DuuH7/Qbn4/JHAGEgle7fuLrIktycgkvgWfESdjdFw11m6emNimPWFKi3ldW/U6v/M5XmxtRqgsg==",
         "dependencies": {
           "FSharp.Core": "5.0.2",
-          "FsCheck": "[3.6.0]",
+          "FsCheck": "[3.6.1]",
           "xunit.extensibility.execution": "[2.4.1, 3.0.0)"
         }
       },
@@ -48,8 +48,8 @@
       },
       "FsCheck": {
         "type": "Transitive",
-        "resolved": "3.6.0",
-        "contentHash": "XjZ5sWf/QKLqB9aMKG7FvrT/8Ak2fPo0ygRstindBWZWU8P3EcmvYJ5UkX0daIL4+bZeaiD9ThkftGlIx3ZewQ==",
+        "resolved": "3.6.1",
+        "contentHash": "1L4MdyFQWxsnfIYHt6stPsKMPLqoi5jU89Ag025vo2Koq2Dp8m9GaGCt4dfFQ7hef0O7kaOcetBo3CTYSixMwg==",
         "dependencies": {
           "FSharp.Core": "5.0.2"
         }
@@ -125,28 +125,28 @@
           "SkiaSharp.NativeAssets.Win32": "[4.159.0, )",
           "SkiaSharp.NativeAssets.macOS": "[4.159.0, )",
           "System.Threading.Channels": "[11.0.1, )",
-          "bblanchon.PDFium.Linux": "[161.0.8218, )",
-          "bblanchon.PDFium.Win32": "[161.0.8218, )",
-          "bblanchon.PDFium.macOS": "[161.0.8218, )"
+          "bblanchon.PDFium.Linux": "[162.0.8230, )",
+          "bblanchon.PDFium.Win32": "[162.0.8230, )",
+          "bblanchon.PDFium.macOS": "[162.0.8230, )"
         }
       },
       "bblanchon.PDFium.Linux": {
         "type": "CentralTransitive",
-        "requested": "[161.0.8218, )",
-        "resolved": "161.0.8218",
-        "contentHash": "IcKpFc7xk10514RSjQilRW+94bqL3naGjPUhNGr6jRj3kTewRlBUu9HalA+sJ0UfR50/HY7KrsNRp+IG0fhDhg=="
+        "requested": "[162.0.8230, )",
+        "resolved": "162.0.8230",
+        "contentHash": "juNqGxsG67dhJNvervNiw4o/R2kC18GvHa2laIaxzUSf/UyenzRR/NsxpLbid+0Pdbn4xDCQv76DnXXpf6g20w=="
       },
       "bblanchon.PDFium.macOS": {
         "type": "CentralTransitive",
-        "requested": "[161.0.8218, )",
-        "resolved": "161.0.8218",
-        "contentHash": "z86xSamjd0Jje8P8M44vvGJB0JhMK09fwnnrbe6wL18y/Y+GeKfsVDJ6qbUb/mqoVPCmoZWLLX9l7WUmlKuHMQ=="
+        "requested": "[162.0.8230, )",
+        "resolved": "162.0.8230",
+        "contentHash": "Bcyq0i1SlHckArwvQKIpwWCsacYwyxxvzh3a6lmo5T7H+QO4QHXKMUTstpuCNk7luL4wrVMUez19qq18Z4Wj6Q=="
       },
       "bblanchon.PDFium.Win32": {
         "type": "CentralTransitive",
-        "requested": "[161.0.8218, )",
-        "resolved": "161.0.8218",
-        "contentHash": "S31SKPM+MRvZ0RweXT+lDZOEaLwJ42trWUUaxb4H8cbX+gQ+zfLBclW2xbYL2BDiYbA1r/e57Hn5aR9Dou14xQ=="
+        "requested": "[162.0.8230, )",
+        "resolved": "162.0.8230",
+        "contentHash": "9WmZ0fM6iNUJop5nbPN4fO8dPT2LLq4j/RAq5CppzKOzgBWBDFsRjUyqXp7XXSS7dk8wrXLjeFtuej/g6ig5uA=="
       },
       "SkiaSharp": {
         "type": "CentralTransitive",
